@@ -1,0 +1,6 @@
+{
+  "name": "Neighbourhood",
+  "description": "Hyperlocal community app for neighbors to borrow tools, share skills, recommend local services, and connect warmly.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
